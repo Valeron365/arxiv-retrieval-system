@@ -1,0 +1,9 @@
+arxiv_data/
+*.zip
+*.json
+*.csv
+__pycache__/
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+venv/
+.venv/
